@@ -3,13 +3,13 @@
   <channel>
     <title>K Clean SCRIPT</title>
     <item>
-      <title>K Clean SCRIPT 2.31</title>
-      <pubDate>Thu, 24 Dec 2026 12:52:02 +0100</pubDate>
-      <sparkle:version>202612241243</sparkle:version>
-      <sparkle:shortVersionString>2.31</sparkle:shortVersionString>
+      <title>K Clean SCRIPT 2.32</title>
+      <pubDate>Thu, 24 Dec 2026 22:13:04 +0100</pubDate>
+      <sparkle:version>202612242209</sparkle:version>
+      <sparkle:shortVersionString>2.32</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Nuovi lettori per copioni PDF che prima non si leggevano (liste CCSL con destinatario, «NOME: battuta», copioni a tabella senza intestazione) e per i Word «NOME: battuta» con titoli di scena; nei cue a due voci ogni battuta va al suo personaggio. Collegamento con K ADR Room e K DubPlan. Correzioni di sicurezza.</p>]]></description>
-      <enclosure url="https://github.com/AlecrimBoipeba/kcleanscript-releases/releases/download/b202612241243/KCleanScript-intel-202612241243.dmg" length="61038265" type="application/octet-stream" sparkle:edSignature="RCfGqMBiYqh5CQA45ThNMiikwinbUrF41EQ5fLV/s3Ly6DBeQyQSyrwa6oSlvbM72gQKHJPmZe/Utxjj4RCUCw=="/>
+      <description><![CDATA[<p>PDF lunghi molto più veloci: i copioni di centinaia di pagine si puliscono in pochi minuti invece di dieci e più.</p>]]></description>
+      <enclosure url="https://github.com/AlecrimBoipeba/kcleanscript-releases/releases/download/b202612242209/KCleanScript-intel-202612242209.dmg" length="61039155" type="application/octet-stream" sparkle:edSignature="b2AXAACrNuGirUCsq5lR5gToLmTDGG9F6vFGJwEykeKINZ5vq4kVEgUJO2tpxsc8JuRmCz5cKo/bX8qo8mD7Ag=="/>
     </item>
   </channel>
 </rss>
