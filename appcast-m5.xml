@@ -3,13 +3,13 @@
   <channel>
     <title>K Clean SCRIPT</title>
     <item>
-      <title>K Clean SCRIPT 2.30</title>
-      <pubDate>Mon, 16 Nov 2026 01:06:50 +0100</pubDate>
-      <sparkle:version>202611160100</sparkle:version>
-      <sparkle:shortVersionString>2.30</sparkle:shortVersionString>
+      <title>K Clean SCRIPT 2.31</title>
+      <pubDate>Thu, 24 Dec 2026 12:52:03 +0100</pubDate>
+      <sparkle:version>202612241243</sparkle:version>
+      <sparkle:shortVersionString>2.31</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Excel per K ADR Export: l'episodio non si prende più da una data nel nome del copione (prima «…_Reel2_2021-09-21» dava 21); «Reel 2» nel nome dà il rullo 2.</p>]]></description>
-      <enclosure url="https://github.com/AlecrimBoipeba/kcleanscript-releases/releases/download/b202611160100/KCleanScript-m5-202611160100.dmg" length="63542108" type="application/octet-stream" sparkle:edSignature="FfkBz0toWYy5pKNc7+jFfhVkme55f6D+riU39A3K9br6Je7tdDhD11+R6rNlwe/gocq9KU4TmR17isAunypuBg=="/>
+      <description><![CDATA[<p>Nuovi lettori per copioni PDF che prima non si leggevano (liste CCSL con destinatario, «NOME: battuta», copioni a tabella senza intestazione) e per i Word «NOME: battuta» con titoli di scena; nei cue a due voci ogni battuta va al suo personaggio. Collegamento con K ADR Room e K DubPlan. Correzioni di sicurezza.</p>]]></description>
+      <enclosure url="https://github.com/AlecrimBoipeba/kcleanscript-releases/releases/download/b202612241243/KCleanScript-m5-202612241243.dmg" length="63553424" type="application/octet-stream" sparkle:edSignature="OOvy+BjH/NIJMWMt4ipntUtz8YEP4yHFE1Vnil9UhgGBgpgB7oJKxXCTR+Muvjc6kQ2HiZA8YvPwPxx2NtmqCg=="/>
     </item>
   </channel>
 </rss>
