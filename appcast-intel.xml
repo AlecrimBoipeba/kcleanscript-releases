@@ -3,13 +3,13 @@
   <channel>
     <title>K Clean SCRIPT</title>
     <item>
-      <title>K Clean SCRIPT 2.32</title>
-      <pubDate>Thu, 24 Dec 2026 22:13:04 +0100</pubDate>
-      <sparkle:version>202612242209</sparkle:version>
-      <sparkle:shortVersionString>2.32</sparkle:shortVersionString>
+      <title>K Clean SCRIPT 2.33</title>
+      <pubDate>Fri, 25 Dec 2026 11:27:14 +0100</pubDate>
+      <sparkle:version>202612251121</sparkle:version>
+      <sparkle:shortVersionString>2.33</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>PDF lunghi molto più veloci: i copioni di centinaia di pagine si puliscono in pochi minuti invece di dieci e più.</p>]]></description>
-      <enclosure url="https://github.com/AlecrimBoipeba/kcleanscript-releases/releases/download/b202612242209/KCleanScript-intel-202612242209.dmg" length="61039155" type="application/octet-stream" sparkle:edSignature="b2AXAACrNuGirUCsq5lR5gToLmTDGG9F6vFGJwEykeKINZ5vq4kVEgUJO2tpxsc8JuRmCz5cKo/bX8qo8mD7Ag=="/>
+      <description><![CDATA[<p>L'anteprima non accetta più i file trascinati per sbaglio: i copioni si trascinano nella lista.</p>]]></description>
+      <enclosure url="https://github.com/AlecrimBoipeba/kcleanscript-releases/releases/download/b202612251121/KCleanScript-intel-202612251121.dmg" length="61049688" type="application/octet-stream" sparkle:edSignature="yua1O/gf/GNgZ6k1QCkB3VsrUtwqmdxw8kMiMw04GSrN7C5ABSJL5vB0xozq7Uikl45kyLH77339rSs4fE7JCg=="/>
     </item>
   </channel>
 </rss>
